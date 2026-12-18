@@ -4,6 +4,10 @@
 
 MarketEdge AI is an independent portfolio project exploring how large language models can support financial markets research without treating generated analysis as verified fact. It combines a market dashboard with a modular research pipeline and a dedicated evaluation workspace.
 
+## Terminal preview
+
+![MarketEdge AI financial markets dashboard](dashboard.png)
+
 ## Workspaces
 
 | Workspace | Function |
